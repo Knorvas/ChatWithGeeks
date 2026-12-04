@@ -1,0 +1,11 @@
+services:
+  geektalk:
+    build: ./server
+  client1:
+    build: ./client
+    ports:
+      - "8081:80"
+  client2:
+    build: ./client
+    ports:
+      - "8082:80"

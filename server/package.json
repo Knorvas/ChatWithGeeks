@@ -1,0 +1,6 @@
+{
+    "name": "geek-chat-server",
+    "dependencies": {
+        "ws": "^8.18.0"
+    }
+}
